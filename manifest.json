@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "rule_version": "2026.12.29",
-  "generated_at": "2026-12-29T15:53:38+08:00",
+  "rule_version": "1.1",
+  "generated_at": "2026-12-29T16:33:37+08:00",
   "generator": "network/rules/iptv/scripts/build_rules.py",
   "upstream": [
     {
@@ -43,6 +43,357 @@
     "excluded": 0,
     "unified_records": 2141
   },
+  "regional": {
+    "policy_version": "1.1",
+    "before": {
+      "US": 838,
+      "UK": 161
+    },
+    "after": {
+      "US": 807,
+      "UK": 148
+    },
+    "shared": {
+      "unique_domains": 30,
+      "by_region": {
+        "US": 26,
+        "UK": 12
+      },
+      "domains": [
+        "59d39900ebfb8.streamlock.net",
+        "5aafcc5de91f1.streamlock.net",
+        "5b622f07944df.streamlock.net",
+        "5bf8041cb3fed.streamlock.net",
+        "5caf24a595d94.streamlock.net",
+        "5d23269b3ec0c.streamlock.net",
+        "5d658d7e9f562.streamlock.net",
+        "627bb251f23c7.streamlock.net",
+        "651c69fa2ff4e.streamlock.net",
+        "cdn-apse1-prod.tsv2.amagi.tv",
+        "cdn-globecast.akamaized.net",
+        "cdn-shop-lc-01.akamaized.net",
+        "cdn-ue1-prod.tsv2.amagi.tv",
+        "cdn-uw2-prod.tsv2.amagi.tv",
+        "cdn.jwplayer.com",
+        "cdn3.wowza.com",
+        "cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv",
+        "content.uplynk.com",
+        "d1msejlow1t3l4.cloudfront.net",
+        "d1rc86nwwc9fag.cloudfront.net",
+        "d39g1vxj2ef6in.cloudfront.net",
+        "fastly.live.brightcove.com",
+        "hlspackager.akamaized.net",
+        "ipv4.pluto.tv",
+        "mdstrm.com",
+        "nbculocallive.akamaized.net",
+        "service-stitcher.clusters.pluto.tv",
+        "voa-ingest.akamaized.net",
+        "vs20.live.opencaster.com",
+        "yuppmedtaorire.akamaized.net"
+      ]
+    },
+    "pending_review": {
+      "US": 5,
+      "UK": 1
+    },
+    "exclusion_reasons": {
+      "US": {
+        "generic_or_pending_review": 5,
+        "shared_multi_country": 26
+      },
+      "UK": {
+        "shared_multi_country": 12,
+        "generic_or_pending_review": 1
+      }
+    },
+    "focus_channels": {
+      "US": {
+        "ABC News": {
+          "status": "covered",
+          "selected_hosts": [
+            "abcnews-livestreams.akamaized.net",
+            "pb-0n3n2ej0w8pl9.akamaized.net"
+          ],
+          "shared_hosts": [],
+          "source_evidence_hosts": [
+            "abcnews-livestreams.akamaized.net",
+            "pb-0n3n2ej0w8pl9.akamaized.net"
+          ]
+        },
+        "CBS News": {
+          "status": "covered",
+          "selected_hosts": [
+            "cbsn-us-vtt.cbsnstream.cbsnews.com",
+            "cbsn-us.cbsnstream.cbsnews.com"
+          ],
+          "shared_hosts": [],
+          "source_evidence_hosts": [
+            "cbsn-us-vtt.cbsnstream.cbsnews.com",
+            "cbsn-us.cbsnstream.cbsnews.com"
+          ]
+        },
+        "NBC News NOW": {
+          "status": "covered",
+          "selected_hosts": [
+            "d1bl6tskrpq9ze.cloudfront.net",
+            "d1si3n1st4nkgb.cloudfront.net",
+            "pb-o6czxr182vtiv.akamaized.net"
+          ],
+          "shared_hosts": [],
+          "source_evidence_hosts": [
+            "d1bl6tskrpq9ze.cloudfront.net",
+            "d1si3n1st4nkgb.cloudfront.net",
+            "pb-o6czxr182vtiv.akamaized.net"
+          ]
+        },
+        "LiveNOW from FOX": {
+          "status": "covered",
+          "selected_hosts": [
+            "amg00488-foxdigital-livenowbyfox-lgus-y0a81.amagi.tv",
+            "fox-foxnewsnow-vizio.amagi.tv",
+            "pb-k5p02dtnr2162.akamaized.net"
+          ],
+          "shared_hosts": [],
+          "source_evidence_hosts": [
+            "amg00488-foxdigital-livenowbyfox-lgus-y0a81.amagi.tv",
+            "fox-foxnewsnow-vizio.amagi.tv",
+            "pb-k5p02dtnr2162.akamaized.net"
+          ]
+        },
+        "FOX News": {
+          "status": "covered",
+          "selected_hosts": [
+            "247preview.foxnews.com"
+          ],
+          "shared_hosts": [],
+          "source_evidence_hosts": [
+            "247preview.foxnews.com"
+          ]
+        },
+        "CNN": {
+          "status": "covered",
+          "selected_hosts": [
+            "amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv",
+            "amg01918-cnnus-amg01918c1-vizio-us-1813.playouts.now.amagi.tv",
+            "amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv",
+            "d2sybdl23b9psq.cloudfront.net",
+            "d3bp6dwmpbdajl.cloudfront.net"
+          ],
+          "shared_hosts": [],
+          "source_evidence_hosts": [
+            "amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv",
+            "amg01918-cnnus-amg01918c1-vizio-us-1813.playouts.now.amagi.tv",
+            "amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv",
+            "d2sybdl23b9psq.cloudfront.net",
+            "d3bp6dwmpbdajl.cloudfront.net"
+          ]
+        },
+        "PBS": {
+          "status": "covered",
+          "selected_hosts": [
+            "amg00953-pbsusa-antiroadshow-xumo-x6ud5.amagi.tv",
+            "amg01597-wnetnewyorkpubl-pbsnature-xumo-8xorq.amagi.tv",
+            "amg02333-pbs-amg02333c1-samsung-au-1253.playouts.now.amagi.tv",
+            "amg02333-pbs-amg02333c11-firetv-us-4242.playouts.now.amagi.tv",
+            "amg02333-pbs-amg02333c5-samsung-nz-2440.playouts.now.amagi.tv",
+            "amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv",
+            "amg02333-pbs-amg02333c8-firetv-us-4239.playouts.now.amagi.tv",
+            "amg02333-pbs-amg02333c8-vizio-us-4411.playouts.now.amagi.tv",
+            "d3hqevbyoxtkoi.cloudfront.net",
+            "d3mr43kyql7wgk.cloudfront.net",
+            "hls-kmosdt.lls.cdn.pbs.org",
+            "ketsdt.lls.pbs.org",
+            "kuondt.lls.pbs.org",
+            "livestream.pbskids.org",
+            "pb-ft51qiiwihqtb.akamaized.net",
+            "pbs.lls.cdn.pbs.org"
+          ],
+          "shared_hosts": [],
+          "source_evidence_hosts": [
+            "amg00953-pbsusa-antiroadshow-xumo-x6ud5.amagi.tv",
+            "amg01597-wnetnewyorkpubl-pbsnature-xumo-8xorq.amagi.tv",
+            "amg02333-pbs-amg02333c1-samsung-au-1253.playouts.now.amagi.tv",
+            "amg02333-pbs-amg02333c11-firetv-us-4242.playouts.now.amagi.tv",
+            "amg02333-pbs-amg02333c5-samsung-nz-2440.playouts.now.amagi.tv",
+            "amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv",
+            "amg02333-pbs-amg02333c8-firetv-us-4239.playouts.now.amagi.tv",
+            "amg02333-pbs-amg02333c8-vizio-us-4411.playouts.now.amagi.tv",
+            "d3hqevbyoxtkoi.cloudfront.net",
+            "d3mr43kyql7wgk.cloudfront.net",
+            "hls-kmosdt.lls.cdn.pbs.org",
+            "ketsdt.lls.pbs.org",
+            "kuondt.lls.pbs.org",
+            "livestream.pbskids.org",
+            "pb-ft51qiiwihqtb.akamaized.net",
+            "pbs.lls.cdn.pbs.org"
+          ]
+        },
+        "Bloomberg Television": {
+          "status": "covered",
+          "selected_hosts": [
+            "66e4bbba.wurl.com",
+            "86ebec83.wurl.com",
+            "d2d98ykcmmhgd4.cloudfront.net",
+            "d8975dc3.wurl.com"
+          ],
+          "shared_hosts": [],
+          "source_evidence_hosts": [
+            "66e4bbba.wurl.com",
+            "86ebec83.wurl.com",
+            "bloomberg.com",
+            "d2d98ykcmmhgd4.cloudfront.net",
+            "d8975dc3.wurl.com",
+            "www.bloomberg.com"
+          ]
+        },
+        "CNBC": {
+          "status": "unconfirmed",
+          "selected_hosts": [],
+          "shared_hosts": [],
+          "source_evidence_hosts": []
+        },
+        "C-SPAN": {
+          "status": "unconfirmed",
+          "selected_hosts": [],
+          "shared_hosts": [],
+          "source_evidence_hosts": []
+        }
+      },
+      "UK": {
+        "BBC One": {
+          "status": "covered",
+          "selected_hosts": [
+            "vs-cmaf-push-uk-live.akamaized.net",
+            "vs-cmaf-pushb-uk-live.akamaized.net",
+            "vs-hls-push-uk-live.akamaized.net",
+            "vs-hls-pushb-uk-live.akamaized.net"
+          ],
+          "shared_hosts": [],
+          "source_evidence_hosts": [
+            "vs-cmaf-push-uk-live.akamaized.net",
+            "vs-cmaf-pushb-uk-live.akamaized.net",
+            "vs-hls-push-uk-live.akamaized.net",
+            "vs-hls-pushb-uk-live.akamaized.net"
+          ]
+        },
+        "BBC Two": {
+          "status": "covered",
+          "selected_hosts": [
+            "vs-cmaf-push-uk-live.akamaized.net",
+            "vs-hls-push-uk-live.akamaized.net"
+          ],
+          "shared_hosts": [],
+          "source_evidence_hosts": [
+            "rdmedia.api.bbc.co.uk",
+            "vs-cmaf-push-uk-live.akamaized.net",
+            "vs-hls-push-uk-live.akamaized.net"
+          ]
+        },
+        "BBC News": {
+          "status": "covered",
+          "selected_hosts": [
+            "b638a299.wurl.com",
+            "pb-iiczlgfysam0q.akamaized.net",
+            "vs-cmaf-push-uk-live.akamaized.net",
+            "vs-cmaf-push-ww-live.akamaized.net",
+            "vs-hls-push-uk-live.akamaized.net",
+            "vs-hls-push-ww-live.akamaized.net",
+            "vs-hls-pushb-ww-live.akamaized.net"
+          ],
+          "shared_hosts": [],
+          "source_evidence_hosts": [
+            "b638a299.wurl.com",
+            "pb-iiczlgfysam0q.akamaized.net",
+            "vs-cmaf-push-uk-live.akamaized.net",
+            "vs-cmaf-push-ww-live.akamaized.net",
+            "vs-hls-push-uk-live.akamaized.net",
+            "vs-hls-push-ww-live.akamaized.net",
+            "vs-hls-pushb-ww-live.akamaized.net"
+          ]
+        },
+        "BBC Parliament": {
+          "status": "unconfirmed",
+          "selected_hosts": [],
+          "shared_hosts": [],
+          "source_evidence_hosts": []
+        },
+        "ITV1": {
+          "status": "unconfirmed",
+          "selected_hosts": [],
+          "shared_hosts": [],
+          "source_evidence_hosts": []
+        },
+        "ITV2": {
+          "status": "unconfirmed",
+          "selected_hosts": [],
+          "shared_hosts": [],
+          "source_evidence_hosts": []
+        },
+        "ITV3": {
+          "status": "unconfirmed",
+          "selected_hosts": [],
+          "shared_hosts": [],
+          "source_evidence_hosts": []
+        },
+        "ITV4": {
+          "status": "unconfirmed",
+          "selected_hosts": [],
+          "shared_hosts": [],
+          "source_evidence_hosts": []
+        },
+        "Channel 4": {
+          "status": "unconfirmed",
+          "selected_hosts": [],
+          "shared_hosts": [],
+          "source_evidence_hosts": []
+        },
+        "Channel 5": {
+          "status": "unconfirmed",
+          "selected_hosts": [],
+          "shared_hosts": [],
+          "source_evidence_hosts": []
+        },
+        "Sky News": {
+          "status": "unconfirmed",
+          "selected_hosts": [],
+          "shared_hosts": [],
+          "source_evidence_hosts": []
+        },
+        "GB News": {
+          "status": "covered",
+          "selected_hosts": [
+            "amg01076-lightning-amg01076c7-klowdtv-us-2128.playouts.now.amagi.tv",
+            "amg01076-lightning-amg01076c7-lg-gb-2019.playouts.now.amagi.tv",
+            "amg01076-lightningintern-gbnewsau-samsungau-et7fz.amagi.tv",
+            "amg01076-lightningintern-gbnewsse-samsungse-q7qjc.amagi.tv",
+            "rakutenaa-lightning-gbnews-rakuten-ccoa9.amagi.tv"
+          ],
+          "shared_hosts": [
+            "cdn-apse1-prod.tsv2.amagi.tv"
+          ],
+          "source_evidence_hosts": [
+            "amg01076-lightning-amg01076c7-klowdtv-us-2128.playouts.now.amagi.tv",
+            "amg01076-lightning-amg01076c7-lg-gb-2019.playouts.now.amagi.tv",
+            "amg01076-lightningintern-gbnewsau-samsungau-et7fz.amagi.tv",
+            "amg01076-lightningintern-gbnewsse-samsungse-q7qjc.amagi.tv",
+            "cdn-apse1-prod.tsv2.amagi.tv",
+            "rakutenaa-lightning-gbnews-rakuten-ccoa9.amagi.tv"
+          ]
+        },
+        "Talk": {
+          "status": "covered",
+          "selected_hosts": [
+            "488f4ce4.wurl.com"
+          ],
+          "shared_hosts": [],
+          "source_evidence_hosts": [
+            "488f4ce4.wurl.com"
+          ]
+        }
+      }
+    }
+  },
+  "source_mode": "cached_unified_source",
   "licenses": [
     {
       "source": "streamline-iptv/iptv-playlists",
@@ -60,6 +411,10 @@
     "loon/IPTV-Global.list": "83e7f45ccd4c02007160a26c09a482e58e09d7999594a358b4c4e0c5b59e34b1",
     "mihomo/IPTV-Core.yaml": "59a613f27195f875258ffe89846aacdb3e75b3fb814b54e00010afa6981c5a12",
     "mihomo/IPTV-US.yaml": "132df3d20d80c5f4d8143efce300618b4bf3e3977c7bd6ee189e73556da718d0",
-    "mihomo/IPTV-Global.yaml": "275044e94038876abd76e2ae4f8aaec78c422c8691e34aaadb98f9dc38ef2562"
+    "mihomo/IPTV-Global.yaml": "275044e94038876abd76e2ae4f8aaec78c422c8691e34aaadb98f9dc38ef2562",
+    "loon/IPTV-US-Streaming.list": "44a445223971911a603697c57554b77e9a5cc4bcefbbd715be8f121398c50976",
+    "mihomo/IPTV-US-Streaming.yaml": "b2e8d6bdcf394565fb1bbe4c6bab2b6bed2119cd8915005aeb29c77d8159151c",
+    "loon/IPTV-UK-Streaming.list": "36d4440250a28b7d1f800f48aecb4b7a40864c89574ac23fbef600ff107fddb7",
+    "mihomo/IPTV-UK-Streaming.yaml": "8b34cb2a158f3487a6954f87f6c68c60422c42ef2bf2ae29f1869c089a7a2740"
   }
 }
