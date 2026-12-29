@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "rule_version": "2026.12.29",
+  "generated_at": "2026-12-29T15:53:38+08:00",
+  "generator": "network/rules/iptv/scripts/build_rules.py",
+  "upstream": [
+    {
+      "id": "streamline-iptv-index",
+      "url": "https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/dist/index.m3u",
+      "kind": "playlist",
+      "commit_sha": "76070d3ef56fa19a6b05fbc658801f33bf364a26",
+      "commit_date": "2026-12-29T04:54:31Z",
+      "commit_message": "Directory build from iptv-org/database@4ad084d iptv-org/iptv@41634cc",
+      "license_url": "https://github.com/streamline-iptv/iptv-playlists/blob/main/LICENSE"
+    },
+    {
+      "id": "streamline-iptv-allowed-hosts",
+      "url": "https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/main/policy/allowed-hosts.txt",
+      "kind": "policy"
+    },
+    {
+      "id": "streamline-iptv-official-domains",
+      "url": "https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/main/policy/official-domains.csv",
+      "kind": "policy"
+    },
+    {
+      "id": "iptv-org",
+      "url": "https://github.com/iptv-org/iptv",
+      "kind": "supplemental_reference",
+      "commit_sha": "41634cc3e4eaae5575f9d4232d6904d560d32aff",
+      "commit_date": "2026-12-29T03:47:52Z",
+      "commit_message": "Update .coderabbit.yaml",
+      "license_url": "https://github.com/iptv-org/iptv/blob/master/LICENSE"
+    }
+  ],
+  "source_records": 5476,
+  "source_unique_domains": 2141,
+  "counts": {
+    "core": 7,
+    "us_candidates": 830,
+    "global_candidates": 1301,
+    "pending_verification": 3,
+    "excluded": 0,
+    "unified_records": 2141
+  },
+  "licenses": [
+    {
+      "source": "streamline-iptv/iptv-playlists",
+      "license_url": "https://github.com/streamline-iptv/iptv-playlists/blob/main/LICENSE"
+    },
+    {
+      "source": "iptv-org/iptv",
+      "license_url": "https://github.com/iptv-org/iptv/blob/master/LICENSE",
+      "license": "Public Domain"
+    }
+  ],
+  "output_sha256": {
+    "loon/IPTV-Core.list": "31852045e00cbb4de0fe2692809ce9677cf11d9a9a605e22c408adf9b564ccfd",
+    "loon/IPTV-US.list": "ef76fb66d32ff175103fbc5797f8c9b2a76565ddb6a464c079afb148522d3283",
+    "loon/IPTV-Global.list": "83e7f45ccd4c02007160a26c09a482e58e09d7999594a358b4c4e0c5b59e34b1",
+    "mihomo/IPTV-Core.yaml": "59a613f27195f875258ffe89846aacdb3e75b3fb814b54e00010afa6981c5a12",
+    "mihomo/IPTV-US.yaml": "132df3d20d80c5f4d8143efce300618b4bf3e3977c7bd6ee189e73556da718d0",
+    "mihomo/IPTV-Global.yaml": "275044e94038876abd76e2ae4f8aaec78c422c8691e34aaadb98f9dc38ef2562"
+  }
+}
